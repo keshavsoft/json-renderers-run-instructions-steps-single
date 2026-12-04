@@ -1353,10 +1353,853 @@ var e = {
 				]
 			}]
 		}]
+	},
+	buildFormFieldNative_hidden: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				dirname: "${dirname}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}"
+			}
+		}]
+	},
+	buildFormFieldNative_text: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				dirname: "${dirname}",
+				list: "${list}",
+				maxlength: "${maxlength}",
+				minlength: "${minlength}",
+				pattern: "${pattern}",
+				placeholder: "${placeholder}",
+				readonly: "${readonly}",
+				required: "${required}",
+				size: "${size}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_search: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				dirname: "${dirname}",
+				list: "${list}",
+				maxlength: "${maxlength}",
+				minlength: "${minlength}",
+				pattern: "${pattern}",
+				placeholder: "${placeholder}",
+				readonly: "${readonly}",
+				required: "${required}",
+				size: "${size}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_tel: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				dirname: "${dirname}",
+				list: "${list}",
+				maxlength: "${maxlength}",
+				minlength: "${minlength}",
+				pattern: "${pattern}",
+				placeholder: "${placeholder}",
+				readonly: "${readonly}",
+				required: "${required}",
+				size: "${size}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_url: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				dirname: "${dirname}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				maxlength: "${maxlength}",
+				minlength: "${minlength}",
+				pattern: "${pattern}",
+				placeholder: "${placeholder}",
+				readonly: "${readonly}",
+				required: "${required}",
+				size: "${size}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_email: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				dirname: "${dirname}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				maxlength: "${maxlength}",
+				minlength: "${minlength}",
+				multiple: "${multiple}",
+				pattern: "${pattern}",
+				placeholder: "${placeholder}",
+				readonly: "${readonly}",
+				required: "${required}",
+				size: "${size}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_password: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocomplete: "${autocomplete}",
+				dirname: "${dirname}",
+				maxlength: "${maxlength}",
+				minlength: "${minlength}",
+				pattern: "${pattern}",
+				placeholder: "${placeholder}",
+				readonly: "${readonly}",
+				required: "${required}",
+				size: "${size}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_date: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				max: "${max}",
+				min: "${min}",
+				readonly: "${readonly}",
+				required: "${required}",
+				step: "${step}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_month: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				max: "${max}",
+				min: "${min}",
+				readonly: "${readonly}",
+				required: "${required}",
+				step: "${step}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_week: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				max: "${max}",
+				min: "${min}",
+				readonly: "${readonly}",
+				required: "${required}",
+				step: "${step}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_time: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				max: "${max}",
+				min: "${min}",
+				readonly: "${readonly}",
+				required: "${required}",
+				step: "${step}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_datetime_local: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				max: "${max}",
+				min: "${min}",
+				readonly: "${readonly}",
+				required: "${required}",
+				step: "${step}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_number: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				max: "${max}",
+				min: "${min}",
+				placeholder: "${placeholder}",
+				readonly: "${readonly}",
+				required: "${required}",
+				step: "${step}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_range: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				list: "${list}",
+				max: "${max}",
+				min: "${min}",
+				step: "${step}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_color: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				alpha: "${alpha}",
+				autocapitalize: "${autocapitalize}",
+				autocomplete: "${autocomplete}",
+				colorspace: "${colorspace}",
+				list: "${list}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_checkbox: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				checked: "${checked}",
+				required: "${required}",
+				switch: "${switch}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_radio: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				checked: "${checked}",
+				required: "${required}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_file: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				accept: "${accept}",
+				capture: "${capture}",
+				multiple: "${multiple}",
+				required: "${required}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_submit: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				formaction: "${formaction}",
+				formenctype: "${formenctype}",
+				formmethod: "${formmethod}",
+				formnovalidate: "${formnovalidate}",
+				formtarget: "${formtarget}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_image: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				alt: "${alt}",
+				formaction: "${formaction}",
+				formenctype: "${formenctype}",
+				formmethod: "${formmethod}",
+				formnovalidate: "${formnovalidate}",
+				formtarget: "${formtarget}",
+				height: "${height}",
+				src: "${src}",
+				width: "${width}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_reset: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	buildFormFieldNative_button: {
+		tagName: "div",
+		attributes: { class: "mb-3" },
+		children: [{
+			tagName: "label",
+			textContent: "${label}",
+			attributes: {
+				for: "${columnName}",
+				class: "form-label fw-semibold"
+			}
+		}, {
+			tagName: "input",
+			attributes: {
+				type: "${type}",
+				id: "${columnName}",
+				name: "${name}",
+				class: "form-control",
+				popovertarget: "${popovertarget}",
+				popovertargetaction: "${popovertargetaction}",
+				value: "${value}",
+				disabled: "${disabled}",
+				form: "${form}",
+				title: "${title}",
+				tabindex: "${tabindex}",
+				autofocus: "${autofocus}"
+			}
+		}]
+	},
+	bootstrapHeader: {
+		tagName: "header",
+		children: [{
+			tagName: "div",
+			attributes: { class: "px-3 py-2 text-bg-dark border-bottom" },
+			children: [{
+				tagName: "div",
+				attributes: { class: "container" },
+				children: [{
+					tagName: "div",
+					attributes: { class: "d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start" },
+					children: [{
+						tagName: "a",
+						attributes: {
+							href: "/",
+							class: "d-flex align-items-center my-2 my-lg-0 me-lg-auto text-white text-decoration-none",
+							"aria-label": "Bootstrap home"
+						},
+						children: [{
+							tagName: "i",
+							attributes: {
+								class: "bi bi-bootstrap-fill fs-2",
+								"aria-hidden": "true"
+							}
+						}]
+					}, {
+						tagName: "ul",
+						attributes: { class: "nav col-12 col-lg-auto my-2 justify-content-center my-md-0 text-small" },
+						children: [{
+							tagName: "li",
+							children: [{
+								tagName: "a",
+								attributes: {
+									href: "#",
+									class: "nav-link text-secondary text-center"
+								},
+								children: [{
+									tagName: "i",
+									attributes: {
+										class: "bi bi-house fs-4 d-block mx-auto mb-1",
+										"aria-hidden": "true"
+									}
+								}, "Home"]
+							}]
+						}, {
+							tagName: "li",
+							children: [{
+								tagName: "a",
+								attributes: {
+									href: "#",
+									class: "nav-link text-white text-center",
+									id: "renderId",
+									role: "button"
+								},
+								children: [{
+									tagName: "i",
+									attributes: {
+										class: "bi bi-table fs-4 d-block mx-auto mb-1",
+										"aria-hidden": "true"
+									}
+								}, "Render"]
+							}]
+						}]
+					}]
+				}]
+			}]
+		}]
+	},
+	headerBase: {
+		tagName: "header",
+		children: [{
+			tagName: "div",
+			attributes: { class: "px-3 py-2 text-bg-dark border-bottom" },
+			children: [{
+				tagName: "div",
+				attributes: { class: "container" },
+				children: [{
+					tagName: "div",
+					attributes: { class: "d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start" },
+					children: [{
+						tagName: "a",
+						attributes: {
+							href: "/",
+							class: "d-flex align-items-center my-2 my-lg-0 me-lg-auto text-white text-decoration-none",
+							"aria-label": "Bootstrap home"
+						},
+						children: [{
+							tagName: "i",
+							attributes: {
+								class: "bi bi-bootstrap-fill fs-2",
+								"aria-hidden": "true"
+							}
+						}]
+					}, {
+						tagName: "ul",
+						attributes: {
+							class: "nav col-12 col-lg-auto my-2 justify-content-center my-md-0 text-small",
+							"data-role": "header-nav-list"
+						},
+						children: []
+					}]
+				}]
+			}]
+		}]
+	},
+	buildHeaderNavItemTemplate: {
+		tagName: "li",
+		children: [{
+			tagName: "a",
+			attributes: {
+				href: "${href}",
+				class: "nav-link text-white text-center"
+			},
+			children: [{
+				tagName: "i",
+				attributes: {
+					class: "${class}",
+					"aria-hidden": "true"
+				}
+			}, "${label}"]
+		}]
 	}
 }, t = {
 	name: "declarative-spec",
-	version: "1.4.1"
+	version: "1.8.1"
 }, n = (e) => {
 	typeof globalThis < "u" && (globalThis.ks ??= {}, globalThis.ks.declarative ??= {}, globalThis.ks.declarative.spec = {
 		meta: t,
@@ -3949,7 +4792,7 @@ var pe = /* @__PURE__ */ new Set([
 	return !0;
 }, Ut = {
 	name: "json-transformer-funcs-primitive",
-	version: "1.9.1"
+	version: "1.11.1"
 }, Wt = (e) => {
 	typeof globalThis < "u" && e && (globalThis.ks ??= {}, globalThis.ks.transformer ??= {}, globalThis.ks.transformer.funcs ??= {}, globalThis.ks.transformer.funcs.primitive = {
 		meta: Ut,
@@ -3962,7 +4805,7 @@ var pe = /* @__PURE__ */ new Set([
 	return typeof a == "string" ? Bt(a, r) : (typeof a != "object" || !a || ("textContent" in a && (a.textContent = Vt(a?.textContent, r)), "attributes" in a && (a.attributes = Rt(a?.attributes, r)), "children" in a && (a.children = zt(a?.children, r))), a);
 };
 Wt(z);
-// node_modules/json-transformer-funcs-one-dimension/src/v9/guard/index.js
+// node_modules/json-transformer-funcs-one-dimension/src/v10/guard/index.js
 var Gt = (e, t) => {
 	if (!Array.isArray(e)) throw TypeError("inSource must be an Array");
 	if (e.length === 0) throw Error("inSource cannot be empty");
@@ -3971,7 +4814,7 @@ var Gt = (e, t) => {
 	return !0;
 }, Kt = {
 	name: "json-transformer-funcs-one-dimension",
-	version: "1.9.1"
+	version: "1.10.1"
 }, qt = (e, t) => {
 	if (typeof globalThis < "u") return globalThis.ks ??= {}, globalThis.ks.transformer ??= {}, globalThis.ks.transformer.funcs ??= {}, globalThis.ks.transformer.funcs.oneDimension = {
 		meta: Kt,
@@ -4060,6 +4903,13 @@ var Yt = ({ outer: e = [], outerSpec: t, getInner: n, innerSpec: r } = {}) => e.
 		meta: an,
 		runInstructions: e
 	});
-}, sn = (e, t, n = !1) => (n && console.log("start : ", e, t), nn(e, t) ? t : e.func === null ? It(e, t, n) : (rn(e, t, $t(e, tn(e, t))), n && console.log("state : ", t), t));
+}, sn = (e, t, n = !1) => {
+	if (n && console.log("start : ", e, t), nn(e, t)) return t;
+	if (e.func === null) return It(e, t, n);
+	let r = tn(e, t);
+	n && console.log("source : ", r);
+	let i = $t(e, r);
+	return n && console.log("result : ", i), rn(e, t, i), n && console.log("state : ", t), t;
+};
 on(sn);
 export { sn as default };

@@ -35,7 +35,7 @@
   "homepage": "https://keshavsoft.github.io/json-renderers-run-instructions-steps-single/",
   "dependencies": {
     "declarative-spec": "^1.4.1",
-    "json-transformer-funcs-one-dimension": "^1.9.9",
+    "json-transformer-funcs-one-dimension": "^1.10.1",
     "json-transformer-funcs-primitive": "^1.9.3",
     "json-transformer-funcs-two-dimensions": "^1.10.1",
     "jsonpathly": "^4.0.0"

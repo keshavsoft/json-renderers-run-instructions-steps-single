@@ -18,7 +18,9 @@ const runStep = (step, state, showLog = false) => {
     }
 
     const source = readSource(step, state);
+    if (showLog) console.log("source : ", source);
     const result = buildResult(step, source);
+    if (showLog) console.log("result : ", result);
     writeResult(step, state, result);
 
     if (showLog) console.log("state : ", state);
