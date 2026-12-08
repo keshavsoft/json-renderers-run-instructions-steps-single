@@ -1,6 +1,6 @@
 {
   "name": "json-renderers-run-instructions-steps-single",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Sequential blueprint instruction step runner for JSON renderers",
   "type": "module",
   "main": "src/index.js",
