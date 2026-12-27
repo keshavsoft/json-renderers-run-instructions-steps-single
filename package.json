@@ -1,6 +1,6 @@
 {
   "name": "json-renderers-run-instructions-steps-single",
-  "version": "1.4.2",
+  "version": "1.5.1",
   "description": "Sequential blueprint instruction step runner for JSON renderers",
   "type": "module",
   "main": "src/index.js",
@@ -34,7 +34,7 @@
   "license": "MIT",
   "homepage": "https://keshavsoft.github.io/json-renderers-run-instructions-steps-single/",
   "dependencies": {
-    "declarative-spec": "^1.8.1",
+    "declarative-spec": "^1.11.3",
     "json-transformer-funcs-one-dimension": "^1.11.1",
     "json-transformer-funcs-primitive": "^1.12.1",
     "json-transformer-funcs-two-dimensions": "^1.10.1",
