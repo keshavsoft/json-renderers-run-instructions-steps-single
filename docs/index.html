@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>json-renderers-run-instructions-steps-single (v5)</title>
+  <style>
+    :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --accent:#0f52ba; --wash:#f8fafc; --soft:#e0ecff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--wash); }
+    header { padding:14px max(24px,calc((100% - 960px)/2)); background:#fff; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; }
+    .brand { font-weight:800; color:var(--accent); text-decoration:none; }
+    nav { display:flex; gap:16px; flex-wrap:wrap; font-size:14px; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    main { max-width:900px; margin:36px auto; padding:0 24px 64px; }
+    h1 { font-size:clamp(26px,4vw,38px); line-height:1.15; margin:0 0 10px; }
+    h2 { font-size:21px; margin:32px 0 10px; }
+    p, li { color:#334155; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:18px 0; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
+    .card h3 { margin:0 0 6px; font-size:15.5px; color:var(--accent); }
+    .card p { margin:0; font-size:13.5px; color:var(--muted); }
+    pre { background:#0f172a; color:#e2e8f0; padding:16px 18px; border-radius:10px; overflow-x:auto; font-size:13.5px; }
+    code { background:#e2e8f0; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre code { background:none; padding:0; color:inherit; }
+    .callout { background:var(--soft); border-left:4px solid var(--accent); padding:14px 18px; border-radius:6px; margin:20px 0; }
+    footer { max-width:900px; margin:0 auto; padding:18px 24px 40px; border-top:1px solid var(--line); font-size:13.5px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html">json-renderers-run-instructions-steps-single</a>
+    <nav>
+      <a href="https://www.npmjs.com/package/json-renderers-run-instructions-steps-single" target="_blank" rel="noopener noreferrer">npm ↗</a>
+      <a href="https://github.com/keshavsoft/json-renderers-run-instructions-steps-single" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://keshavsoft.github.io/json-renderers-run-instructions-steps/" target="_blank" rel="noopener noreferrer">steps ↗</a>
+      <a href="https://keshavsoft.github.io/json-renderers-run-instructions/" target="_blank" rel="noopener noreferrer">run-instructions ↗</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Atomic single-step instruction executor (<code>v5</code> · <code>1.5.1</code>)</h1>
+    <p>Runs one instruction descriptor against <code>state = { base, data }</code> in four clean stages.</p>
+    <div class="grid">
+      <div class="card"><h3>1. shouldSkip</h3><p>Checks optional <code>skipIf</code> condition before doing any work.</p></div>
+      <div class="card"><h3>2. readSource</h3><p>Queries values from <code>state</code> via <code>jsonpathly</code> (or handles static <code>func: null</code> steps).</p></div>
+      <div class="card"><h3>3. buildResult</h3><p>Delegates to primitive, 1D, or 2D transformer packages using <code>declarative-spec</code>.</p></div>
+      <div class="card"><h3>4. writeResult</h3><p>Pushes built nodes into <code>destinationPath</code> — or directly into array <code>state.base</code> (<code>v5</code>).</p></div>
+    </div>
+    <div class="callout"><strong>New in <code>v5</code>:</strong> when <code>destinationPath</code> finds no wrapper node and <code>state.base</code> is an array (<code>[]</code>), <code>writeResult.js</code> pushes built nodes straight into <code>state.base</code> so no-base definitions like <code>table.bodyOnlyNoBase</code> return pure <code>&lt;tr&gt;[]</code> rows.</div>
+    <h2>Install &amp; Usage</h2>
+    <pre><code>npm install json-renderers-run-instructions-steps-single</code></pre>
+    <pre><code>import runStep from "json-renderers-run-instructions-steps-single";
+
+const rows = [];
+runStep(buildBodyStep, { base: rows, data }, false);</code></pre>
+  </main>
+  <footer>MIT © KeshavSoft · <a href="https://www.npmjs.com/package/json-renderers-run-instructions-steps-single" target="_blank" rel="noopener noreferrer">npm</a> · <a href="https://github.com/keshavsoft/json-renderers-run-instructions-steps-single" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+</body>
+</html>
